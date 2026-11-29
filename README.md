@@ -1,7 +1,7 @@
 # Baorong Yang
 
 **AI Infra · 昇腾 CANN 算子 · Coding Agent**  
-智能科学与技术硕士生，2027 届。我用 Ascend C 开发和优化算子，也开发了 [KitAgent](https://github.com/zed123214/kitagent)，让每次算子修改都能对照参考实现检查精度、对照基线测量耗时。
+我用 Ascend C 开发和优化算子。我写了 [KitAgent](https://github.com/zed123214/kitagent)，用它检查改动后的精度，再和基线比较耗时。
 
 ## 昇腾算子
 

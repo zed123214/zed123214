@@ -27,6 +27,4 @@
 
 ## 联系方式
 
-欢迎交流 AI Infra 与 Coding Agent 方向的研发岗位。
-
 [学术主页](https://zed123214.github.io/) · [yangbaorong78@gmail.com](mailto:yangbaorong78@gmail.com)
